@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0078-subsets) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0090-subsets-ii) |
@@ -478,4 +480,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2305-fair-distribution-of-cookies](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2305-fair-distribution-of-cookies) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
