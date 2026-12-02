@@ -1,0 +1,81 @@
+class Solution {
+public:
+bool isSafe(int rowindex,int colindex,int n ,  vector<vector<char>>&board){
+
+    // check left horizontal
+   int row = rowindex;
+   int col = colindex;
+
+   // Iam traversing col from right to left
+   while(col >= 0 ){
+        if(board[row][col] == 'Q'){
+          return false;
+        }
+    //  rowindex ki value same rahegi lekin colindex ki value decrease hogi kyonki hm right to left ja rhe hain
+    col--;
+   }
+
+   // check left upper diagonal
+   row = rowindex;
+   col = colindex;
+
+   while(row >= 0 && col >= 0){
+     if(board[row][col] == 'Q'){
+          return false;
+     }
+           // rowindex or colindex dono ki value decrease hogi by one
+           row--;
+           col--;
+   }
+
+   // check lower diagonal
+   row = rowindex;
+   col = colindex;
+
+   while(row < n && col >= 0 ){
+     if(board[row][col] == 'Q'){
+          return false;
+     }
+           // rowindex ki value increase hogi or  colindex  ki value decrease hogi 
+           row++;
+           col--;
+   }
+ 
+
+   return true;
+}
+
+void recursion(vector<vector<char>>&board,int n, int colindex, int&ans){
+
+   if(colindex >= n){
+    ans++;
+    return;
+  }
+
+    // current column ke har cell par jakr ya yani current column ki hr row pr jakar Queen Place krna hai
+    // Or baki part recursion ko dedena hai
+   for(int rowindex = 0; rowindex<n; rowindex++){
+
+        if(isSafe(rowindex,colindex,n, board)){
+
+            board[rowindex][colindex] = 'Q';
+
+            recursion(board,n,colindex+1,ans);
+
+            // important thing - backtracking
+            board[rowindex][colindex] = '.';
+        }
+    }
+}
+    int totalNQueens(int n) {
+          vector<vector<char>> board(n, vector<char>(n, '.'));
+
+        // I will fill queens column wise
+        int colIndex = 0;
+
+        int ans = 0;
+        recursion(board,n,colIndex,ans);
+
+        return ans;  
+    }
+};
