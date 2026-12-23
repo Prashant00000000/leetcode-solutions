@@ -37,7 +37,7 @@ public:
             return 0;
         }
 
-        // Already calculated
+       
         if(dp[i] != -1) {
             return dp[i];
         }
@@ -54,6 +54,34 @@ public:
 
         // Exclude
         int exclude = memoisation(i + 1, startTime, endTime, profit, dp);
+
+        return dp[i] = max(include, exclude);
+    }
+
+     int binarySearch(int i, vector<int>& startTime,
+             vector<int>& endTime, vector<int>& profit,
+             vector<int>& dp) {
+
+        int n = startTime.size();
+
+        // Base case
+        if(i >= n) {
+            return 0;
+        }
+
+       
+        if(dp[i] != -1) {
+            return dp[i];
+        }
+
+        // Include
+        int j = lower_bound(startTime.begin() + i + 1, startTime.end(), endTime[i]) - startTime.begin();
+
+        int include = profit[i] +
+                      binarySearch(j, startTime, endTime, profit, dp);
+
+        // Exclude
+        int exclude = binarySearch(i + 1, startTime, endTime, profit, dp);
 
         return dp[i] = max(include, exclude);
     }
@@ -82,6 +110,7 @@ public:
         vector<int> dp(n, -1);
 
        // return recursion(0, startTime, endTime, profit);
-       return memoisation(0, startTime, endTime, profit, dp);
+     //  return memoisation(0, startTime, endTime, profit, dp);
+     return binarySearch(0, startTime, endTime, profit, dp);
     }
 };
