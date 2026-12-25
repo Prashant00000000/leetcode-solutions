@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0096-unique-binary-search-trees](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0670-maximum-swap) |
@@ -512,4 +513,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0052-n-queens-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
