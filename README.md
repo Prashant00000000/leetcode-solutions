@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0670-maximum-swap) |
 | [1323-maximum-69-number](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1323-maximum-69-number) |
+| [3894-traffic-signal-color](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3894-traffic-signal-color](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
+| [3894-traffic-signal-color](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
