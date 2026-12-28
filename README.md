@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1306-jump-game-iii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1306-jump-game-iii) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1673-find-the-most-competitive-subsequence) |
+| [1854-maximum-population-year](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1901-find-a-peak-element-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2104-sum-of-subarray-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1094-car-pooling](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
+| [1854-maximum-population-year](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [2270-number-of-ways-to-split-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -529,4 +531,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [1854-maximum-population-year](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1854-maximum-population-year) |
 <!---LeetCode Topics End-->
