@@ -1,12 +1,15 @@
 class Solution {
 public:
 
+// TC - O(N)
 bool isSafe(int rowindex,int colindex,int n ,  vector<vector<char>>&board){
 
     // check left horizontal
    int row = rowindex;
    int col = colindex;
 
+
+    // left horizontal check 
    // Iam traversing col from right to left
    while(col >= 0 ){
         if(board[row][col] == 'Q'){
@@ -29,7 +32,7 @@ bool isSafe(int rowindex,int colindex,int n ,  vector<vector<char>>&board){
            col--;
    }
 
-   // check lower diagonal
+   // check left - lower diagonal
    row = rowindex;
    col = colindex;
 
@@ -44,6 +47,14 @@ bool isSafe(int rowindex,int colindex,int n ,  vector<vector<char>>&board){
 
    return true;
 }
+
+// TC - O(N * N!) -> reccursion 
+// TC of copying answer in base case
+// N rows hain 
+// hr row main N chars hain
+// total tc of copying is O(N*N) = O(N^2)
+
+// full code tc-> O(N^2 + N*N!)
 
 void recursion(vector<vector<char>>&board,int n, int colindex,  vector<vector<string>>&ans){
 
@@ -90,3 +101,6 @@ void recursion(vector<vector<char>>&board,int n, int colindex,  vector<vector<st
         return ans;
     }
 };
+
+// sc -> ans vector -> O(N^2)
+// recursive stack takes n columns so rec stack tc is -> O(N)
