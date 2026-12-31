@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2305-fair-distribution-of-cookies](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2305-fair-distribution-of-cookies) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 ## String
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1323-maximum-69-number](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1673-find-the-most-competitive-subsequence) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Sliding Window
 |  |
 | ------- |
