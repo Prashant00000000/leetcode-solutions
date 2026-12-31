@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2270-number-of-ways-to-split-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2305-fair-distribution-of-cookies](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2305-fair-distribution-of-cookies) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 ## Prefix Sum
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [1094-car-pooling](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1094-car-pooling) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2295-replace-elements-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
