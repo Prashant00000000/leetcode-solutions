@@ -540,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1854-maximum-population-year](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
