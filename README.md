@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Prashant00000000/leetcode-solutions/tree/master/2559-count-vowel-strings-in-ranges) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Prashant00000000/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
