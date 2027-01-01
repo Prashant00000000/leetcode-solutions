@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0456-132-pattern](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0456-132-pattern) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1901-find-a-peak-element-ii](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1901-find-a-peak-element-ii) |
@@ -560,4 +561,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Prashant00000000/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prashant00000000/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
