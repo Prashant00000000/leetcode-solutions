@@ -2,26 +2,26 @@ class Solution {
 public:
     vector<int> findErrorNums(vector<int>& nums) {
 
-        int n = nums.size();
-        unordered_map<int,int> mp;
+        long long n = nums.size();
 
-        int duplicate = -1;
-        int missing = -1;
+        long long sum = n * (n + 1) / 2;
+        long long sqSum = n * (n + 1) * (2 * n + 1) / 6;
 
-        for(int i = 0; i < n; i++) {
-            mp[nums[i]]++;
+        long long actualSum = 0;
+        long long actualSqSum = 0;
+
+        for(int x : nums) {
+            actualSum += x;
+            actualSqSum += 1LL * x * x;
         }
 
-        for(int i = 1; i <= n; i++) {
+        long long diff = actualSum - sum;
+        long long sqDiff = actualSqSum - sqSum;
 
-            if(mp[i] == 2) {
-                duplicate = i;
-            }
+        long long total = sqDiff / diff;
 
-            if(mp[i] == 0) {
-                missing = i;
-            }
-        }
+        int duplicate = (diff + total) / 2;
+        int missing = total - duplicate;
 
         return {duplicate, missing};
     }
