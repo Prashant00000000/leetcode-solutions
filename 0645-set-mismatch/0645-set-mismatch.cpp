@@ -1,31 +1,30 @@
 class Solution {
 public:
-// cycle sort-> Har number ko uski correct index par place karna hai.
     vector<int> findErrorNums(vector<int>& nums) {
 
         int n = nums.size();
+        int duplicate = -1;
+        int missing = -1;
 
-        int i = 0;
+        for(int i = 0; i < n; i++) {
 
-        while(i < n) {
+            int index = abs(nums[i]) - 1;
 
-            int correctIndex = nums[i] - 1;
-
-            if(nums[i] != nums[correctIndex]) {
-                swap(nums[i], nums[correctIndex]);
+            if(nums[index] < 0) {
+                duplicate = abs(nums[i]);
             }
             else {
-                i++;
+                nums[index] = -nums[index];
             }
         }
 
         for(int i = 0; i < n; i++) {
 
-            if(nums[i] != i + 1) {
-                return {nums[i], i + 1};
+            if(nums[i] > 0) {
+                missing = i + 1;
             }
         }
 
-        return {-1, -1};
+        return {duplicate, missing};
     }
 };
