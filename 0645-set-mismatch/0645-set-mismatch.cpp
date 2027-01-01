@@ -1,28 +1,31 @@
 class Solution {
 public:
+// cycle sort-> Har number ko uski correct index par place karna hai.
     vector<int> findErrorNums(vector<int>& nums) {
 
-        long long n = nums.size();
+        int n = nums.size();
 
-        long long sum = n * (n + 1) / 2;
-        long long sqSum = n * (n + 1) * (2 * n + 1) / 6;
+        int i = 0;
 
-        long long actualSum = 0;
-        long long actualSqSum = 0;
+        while(i < n) {
 
-        for(int x : nums) {
-            actualSum += x;
-            actualSqSum += 1LL * x * x;
+            int correctIndex = nums[i] - 1;
+
+            if(nums[i] != nums[correctIndex]) {
+                swap(nums[i], nums[correctIndex]);
+            }
+            else {
+                i++;
+            }
         }
 
-        long long diff = actualSum - sum;
-        long long sqDiff = actualSqSum - sqSum;
+        for(int i = 0; i < n; i++) {
 
-        long long total = sqDiff / diff;
+            if(nums[i] != i + 1) {
+                return {nums[i], i + 1};
+            }
+        }
 
-        int duplicate = (diff + total) / 2;
-        int missing = total - duplicate;
-
-        return {duplicate, missing};
+        return {-1, -1};
     }
 };
