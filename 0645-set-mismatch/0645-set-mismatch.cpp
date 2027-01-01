@@ -1,28 +1,27 @@
 class Solution {
 public:
     vector<int> findErrorNums(vector<int>& nums) {
+
         int n = nums.size();
+        unordered_map<int,int> mp;
+
         int duplicate = -1;
         int missing = -1;
 
-        sort(nums.begin(), nums.end());
-
         for(int i = 0; i < n; i++) {
-
-            if(i > 0 && nums[i] == nums[i-1]) {
-                duplicate = nums[i];
-            }
+            mp[nums[i]]++;
         }
 
-        int expected_no = 1;
+        for(int i = 1; i <= n; i++) {
 
-        for(int i = 0; i < n; i++) {
-            if(nums[i] == expected_no) {
-                expected_no++;
+            if(mp[i] == 2) {
+                duplicate = i;
+            }
+
+            if(mp[i] == 0) {
+                missing = i;
             }
         }
-
-        missing = expected_no;
 
         return {duplicate, missing};
     }
